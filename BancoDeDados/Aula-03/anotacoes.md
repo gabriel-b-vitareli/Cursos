@@ -25,6 +25,8 @@ erDiagram
 
 Após modelar, iremos executar as etapas de criação e de inserção dos dados.
 
+## **Criando a Tabela:**
+
 Para criar uma tabela para registrar os dados dos produtos, utilizando a extensão previamente instalada, iremos clicar com o botão direito no banco de dados chamado "loja", depois em "New Query". 
 
 Isso abrirá um arquivo de query. Nesse arquivo, utlizamos o seguinte código:
@@ -40,6 +42,7 @@ CREATE TABLE produtos(
 
 Então pressionar `F5`. Isso deve mostrar a mensagem "`null rows created`".
 
+### **Visualizando a Tabela:**
 Agora, para consultarmos todos os elementos da tabela, utilizaremos o seguinte código no arquivo de query:
 
 ```postgresql
@@ -49,6 +52,8 @@ SELECT * FROM produtos;
 No momento a tabela está vazia, então o resultado deve se parecer com isso:
 
 ![A tabela está vazia](tabela-vazia.png)
+
+### **Adicionando Itens na Tabela:**
 
 Agora vamos adicionar nosso primeiro produto: Uma caneta. No arquivo de query, o seguinte código:
 
